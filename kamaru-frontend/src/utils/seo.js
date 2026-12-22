@@ -3,7 +3,7 @@ import { useEffect } from "react";
 // Per-page SEO for the single-page app. Google renders JavaScript and reads these updates;
 // link previews (WhatsApp/Facebook) only see the defaults in public/index.html.
 export const SITE = "https://kamaruchallenge.africa";
-const DEFAULT_IMAGE = `${SITE}/og-image.jpg`;
+const DEFAULT_IMAGE = `${SITE}/kamaru-challenge-share.jpg`;
 const BRAND = "Kamaru Challenge";
 
 const setMeta = (attr, key, value) => {

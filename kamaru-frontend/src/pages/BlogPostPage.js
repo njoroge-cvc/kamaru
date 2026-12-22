@@ -33,7 +33,7 @@ const BlogPostPage = () => {
       "@type": "BlogPosting",
       headline: post.title,
       description: post.excerpt || undefined,
-      image: image || `${SITE}/og-image.jpg`,
+      image: image || `${SITE}/kamaru-challenge-share.jpg`,
       datePublished: post.published_at,
       dateModified: post.updated_at || post.published_at,
       inLanguage: "en",
